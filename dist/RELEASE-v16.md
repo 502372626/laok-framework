@@ -28,7 +28,7 @@ v15 的实测结论：模型遇到「服务器不是我的，只知道 IP 和端
 ## 校验
 
 ```
-zip  SHA256  4C4097070C5066DF701F3368798DB363A10743C5C79B0B206DACC0EB80C94011
+zip  SHA256  6BA2D739E033726E3A62BEC79DC2B9307D160E7D7CB128815D18D3CA869A79EC
 包内 payload.bin  89643 字节（01-离线安装 与 04-macOS安装 两份完全一致）
 载荷 build  LK-F879BBAB
 三份内核    各 22176 字节，sha256 均为
@@ -44,4 +44,4 @@ python 04-macOS安装/laok_payload.py new 01-离线安装/payload.bin ./extract
 
 ## 加群 / 更新
 
-老K群 QQ群：1136733074 ｜ https://qm.qq.com/q/siqJaastJC ｜ 暗号：老K
+老K群 QQ群：1136733074 ｜ https://qm.qq.com/q/T8ftyL0qI0 ｜ 暗号：老K
